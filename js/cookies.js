@@ -1,3 +1,5 @@
+console.log("script loaded");
+
 let cookies = confirm("Wil je cookies accepteren?");
 
 if (cookies === true) {

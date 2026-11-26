@@ -1,4 +1,3 @@
-
 /* BODY */
 
 body {
@@ -8,7 +7,7 @@ body {
     display: flex;
     flex-direction: column;
 
-    background-color: #d3cbb9;
+    background-color: #D3CBB9;
     background-image: url("../foto/back-ground.jpg");
     background-size: cover;
     background-position: center;
@@ -73,6 +72,11 @@ nav a:not(.home):hover {
     border-radius: 30px;
 }
 
+nav li:last-child {
+    margin-left: auto;
+    margin-right: 25px;
+}
+
 /* LOGO HOVER */
 
 .logo-wit {
@@ -123,7 +127,8 @@ table {
     opacity: 80%;
 }
 
-th, td {
+th,
+td {
     text-align: left;
     padding: 15px;
     font-size: 20px;
@@ -134,23 +139,57 @@ thead th {
     color: #26391D;
 }
 
-thead, tbody {
+thead,
+tbody {
     outline: 1.5px solid #312320;
     border-radius: 15px;
     color: #312320;
     background-clip: padding-box;
 }
 
-tbody tr:not(:last-child) {
-    background-image: linear-gradient(#D3CBB9, #D3CBB9);
-    background-size: calc(100% - 40px) 1px;
-    background-position: center bottom;
-    background-repeat: no-repeat;
-}
-
 thead th,
 tbody td {
     background-color: #f0eadc;
+}
+
+/* AFGERONDE HOEKEN TABELKOP */
+
+thead th:first-child {
+    border-radius: 15px 0 0 15px;
+}
+
+thead th:last-child {
+    border-radius: 0 15px 15px 0;
+}
+
+/* AFGERONDE HOEKEN TABELINHOUD */
+
+tbody tr:first-child td:first-child {
+    border-top-left-radius: 15px;
+}
+
+tbody tr:first-child td:last-child {
+    border-top-right-radius: 15px;
+}
+
+tbody tr:last-child td:first-child {
+    border-bottom-left-radius: 15px;
+}
+
+tbody tr:last-child td:last-child {
+    border-bottom-right-radius: 15px;
+}
+
+/* SCHEIDINGSLIJNEN */
+
+tbody tr:not(:last-child) {
+    background-image: linear-gradient(
+        #D3CBB9,
+        #D3CBB9
+    );
+    background-size: calc(100% - 40px) 1px;
+    background-position: center bottom;
+    background-repeat: no-repeat;
 }
 
 /* GIFS */
@@ -190,4 +229,104 @@ footer {
 
 .footer-links p {
     margin: 0;
+}
+
+/* THEME BUTTON */
+
+#themeButton {
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#themeButton img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    display: none;
+}
+
+/* LIGHT MODE ICONS */
+
+#themeButton #moonIcon {
+    display: block;
+}
+
+#themeButton:hover #moonIcon {
+    display: none;
+}
+
+#themeButton:hover #moonHover {
+    display: block;
+}
+
+/* DARK MODE ICONS */
+
+body.dark-mode #themeButton #moonIcon,
+body.dark-mode #themeButton #moonHover {
+    display: none;
+}
+
+body.dark-mode #themeButton #sunIcon {
+    display: block;
+}
+
+body.dark-mode #themeButton:hover #sunIcon {
+    display: none;
+}
+
+body.dark-mode #themeButton:hover #sunHover {
+    display: block;
+}
+
+/* DARK MODE BODY */
+
+body.dark-mode {
+    background-color: #000000;
+    background-image: url("../foto/back-ground_black.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* DARK MODE TITEL */
+
+body.dark-mode h1 {
+    color: #D3CBB9;
+}
+
+/* DARK MODE MIJN ONTWIKKELING */
+
+body.dark-mode .ontwikkeling {
+    border-color: #D3CBB9;
+}
+
+/* DARK MODE TABEL */
+
+body.dark-mode table {
+    background: transparent;
+}
+
+/* BEIGE OMLIJNING */
+
+body.dark-mode thead,
+body.dark-mode tbody {
+    outline-color: #D3CBB9;
+}
+
+/* BEIGE TUSSENRUIMTES */
+
+body.dark-mode tbody tr:not(:last-child) td {
+    box-shadow: 0 6px 0 #D3CBB9;
+}
+
+/* DARK MODE FOOTER */
+
+body.dark-mode footer {
+    color: #D3CBB9;
+    background: transparent;
 }

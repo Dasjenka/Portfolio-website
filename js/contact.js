@@ -1,3 +1,5 @@
+console.log("script loaded");
+
 const contactForm = document.querySelector("form");
 
 contactForm.addEventListener("submit", function(event) {

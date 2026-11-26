@@ -52,7 +52,7 @@ nav ul {
     border-radius: 100px;
     display: flex;
     align-items: center;
-    width: calc(100% - 10px);
+    width: 100%;
 }
 
 nav a {
@@ -71,6 +71,11 @@ nav a:hover {
 
 nav a:not(.home):hover {
     border-radius: 30px;
+}
+
+nav li:last-child {
+    margin-left: auto;
+    margin-right: 25px;
 }
 
 /* LOGO HOVER */
@@ -127,6 +132,11 @@ h1 {
     padding: 25px;
     box-sizing: border-box;
     background-color: #ffffffe6;
+}
+
+.heading h2 {
+    font-size: 40px;
+    color: #312320;
 }
 
 .heading p {
@@ -222,4 +232,79 @@ footer {
 
 .footer-links p {
     margin: 0;
+}
+
+/* LIGHT MODE & DARK MODE BUTTON */
+
+#themeButton {
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#themeButton img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    display: none;
+}
+
+/* Light Mode */
+#themeButton #moonIcon {
+    display: block;
+}
+
+#themeButton:hover #moonIcon {
+    display: none;
+}
+
+#themeButton:hover #moonHover {
+    display: block;
+}
+
+/* Dark Mode */
+body.dark-mode #themeButton #moonIcon,
+body.dark-mode #themeButton #moonHover {
+    display: none;
+}
+
+body.dark-mode #themeButton #sunIcon {
+    display: block;
+}
+
+body.dark-mode #themeButton:hover #sunIcon {
+    display: none;
+}
+
+body.dark-mode #themeButton:hover #sunHover {
+    display: block;
+}
+
+/* DARK MODE */
+
+body.dark-mode {
+    background-image: url("../foto/back-ground_black.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+body.dark-mode h1 {
+    color: #D3CBB9;
+}
+
+body.dark-mode footer {
+    color: #D3CBB9;
+    background: black;
+}
+
+/* DARK MODE - OVER MIJ & FOTO */
+
+body.dark-mode .heading,
+body.dark-mode .intro-foto {
+    border: 1px solid #D3CBB9;
 }

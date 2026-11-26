@@ -68,6 +68,13 @@ nav a:not(.home):hover {
     border-radius: 30px;
 }
 
+/* THEME BUTTON POSITION */
+
+nav li:last-child {
+    margin-left: auto;
+    margin-right: 25px;
+}
+
 /* LOGO HOVER */
 
 .logo-wit {
@@ -217,4 +224,97 @@ footer {
 
 .footer-links p {
     margin: 0;
+}
+
+/* THEME BUTTON */
+
+#themeButton {
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#themeButton img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    display: none;
+}
+
+/* LIGHT MODE ICONS */
+
+#themeButton #moonIcon {
+    display: block;
+}
+
+#themeButton:hover #moonIcon {
+    display: none;
+}
+
+#themeButton:hover #moonHover {
+    display: block;
+}
+
+/* DARK MODE ICONS */
+
+body.dark-mode #themeButton #moonIcon,
+body.dark-mode #themeButton #moonHover {
+    display: none;
+}
+
+body.dark-mode #themeButton #sunIcon {
+    display: block;
+}
+
+body.dark-mode #themeButton:hover #sunIcon {
+    display: none;
+}
+
+body.dark-mode #themeButton:hover #sunHover {
+    display: block;
+}
+
+/* DARK MODE BODY */
+
+body.dark-mode {
+    background-color: #000000;
+    background-image: url("../foto/back-ground_black.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* DARK MODE TITEL */
+
+body.dark-mode h1 {
+    color: #D3CBB9;
+}
+
+/* DARK MODE CONTACTINFORMATIE */
+
+body.dark-mode .contact-info {
+    border-color: #D3CBB9;
+}
+
+/* DARK MODE GOOGLE MAPS */
+
+body.dark-mode .contact-info iframe {
+    border-color: #D3CBB9;
+}
+
+/* DARK MODE FORMULIER */
+
+body.dark-mode form {
+    border-color: #D3CBB9;
+}
+
+/* DARK MODE FOOTER */
+
+body.dark-mode footer {
+    color: #D3CBB9;
+    background: transparent;
 }

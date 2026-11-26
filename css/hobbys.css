@@ -8,7 +8,7 @@ body {
     display: flex;
     flex-direction: column;
 
-    background-image: url("../foto/back-ground_black.png");
+    background-image: url("../foto/back-ground.jpg");
     background-size: auto;
     background-position: center top;
     background-repeat: repeat;
@@ -72,6 +72,13 @@ nav a:not(.home):hover {
     border-radius: 30px;
 }
 
+/* THEME BUTTON POSITION */
+
+nav li:last-child {
+    margin-left: auto;
+    margin-right: 25px;
+}
+
 /* LOGO HOVER */
 
 .logo-wit {
@@ -95,7 +102,7 @@ main {
 }
 
 h1 {
-    color: #D3CBB9;
+    color: #312320;
     font-size: 45px;
 }
 
@@ -156,15 +163,104 @@ footer {
     justify-content: space-between;
     align-items: center;
     padding: 20px 80px;
-    color: #D3CBB9;
 
     background: linear-gradient(
         to bottom,
-        black 0%,
-        black 100%
+        transparent 0%,
+        white 100%
     );
 }
 
 .footer-links p {
     margin: 0;
+}
+
+/* THEME BUTTON */
+
+#themeButton {
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#themeButton img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    display: none;
+}
+
+/* LIGHT MODE ICONS */
+
+#themeButton #moonIcon {
+    display: block;
+}
+
+#themeButton:hover #moonIcon {
+    display: none;
+}
+
+#themeButton:hover #moonHover {
+    display: block;
+}
+
+/* DARK MODE ICONS */
+
+body.dark-mode #themeButton #moonIcon,
+body.dark-mode #themeButton #moonHover {
+    display: none;
+}
+
+body.dark-mode #themeButton #sunIcon {
+    display: block;
+}
+
+body.dark-mode #themeButton:hover #sunIcon {
+    display: none;
+}
+
+body.dark-mode #themeButton:hover #sunHover {
+    display: block;
+}
+
+/* DARK MODE BODY */
+
+body.dark-mode {
+    background-color: #000000;
+    background-image: url("../foto/back-ground_black.png");
+}
+
+/* DARK MODE TITEL */
+
+body.dark-mode h1 {
+    color: #D3CBB9;
+}
+
+/* DARK MODE HOBBY BLOKKEN */
+
+body.dark-mode .hobby-blok {
+    border-color: #D3CBB9;
+}
+
+/* DARK MODE HOBBY TEKST */
+
+body.dark-mode .hobby-tekst {
+    border-color: #D3CBB9;
+}
+
+/* DARK MODE VIDEO */
+
+body.dark-mode .hobby-video video {
+    border-color: #D3CBB9;
+}
+
+/* DARK MODE FOOTER */
+
+body.dark-mode footer {
+    color: #D3CBB9;
+    background: transparent;
 }
