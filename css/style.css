@@ -308,3 +308,70 @@ body.dark-mode .heading,
 body.dark-mode .intro-foto {
     border: 1px solid #D3CBB9;
 }
+
+/* PROJECT COUNTDOWN */
+
+.countdown {
+    background-color: #f0eadc;
+    border: 1px solid #312320;
+    border-radius: 20px;
+    padding: 30px;
+    width: 700px;
+    max-width: calc(100% - 50px);
+    margin: 30px auto 60px;
+    box-sizing: border-box;
+    text-align: center;
+    color: #312320;
+}
+
+.countdown h2 {
+    font-size: 30px;
+    margin-top: 0;
+}
+
+/* COUNTDOWN CONTAINER */
+
+.countdown-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* COUNTDOWN VAKJES */
+
+.countdown-box {
+    background-color: #D3CBB9;
+    border: 1px solid #312320;
+    border-radius: 15px;
+    padding: 20px 10px;
+}
+
+.countdown-box span {
+    font-size: 40px;
+    font-weight: bold;
+    font-variant-numeric: tabular-nums;
+}
+
+.countdown-box p {
+    font-size: 18px;
+    margin: 10px 0 0;
+}
+
+#countdownMessage {
+    margin-top: 25px;
+    margin-bottom: 0;
+}
+
+/* DARK MODE COUNTDOWN */
+
+body.dark-mode .countdown {
+    background-color: #312320;
+    border-color: #D3CBB9;
+    color: #D3CBB9;
+}
+
+body.dark-mode .countdown-box {
+    background-color: #D3CBB9;
+    border-color: #D3CBB9;
+    color: #312320;
+}

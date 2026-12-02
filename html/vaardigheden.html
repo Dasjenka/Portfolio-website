@@ -1,18 +1,19 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <link rel="stylesheet" href="../css/vaardigheden.css">
+    <link rel="stylesheet" href="../css/responsive.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vaardigheden</title>
     <script src="../js/theme.js" defer></script>
+    <script src="../js/menu.js" defer></script>
 </head>
-<body>
+<body class="vaardigheden-page">
 
     <header>
         <nav>
-            <ul>
+            <ul id="navList">
                 <li>
                     <a class="home" href="../index.html" aria-label="Home">
                         <img class="logo-zwart" src="../Logo/ZWART_Logo.png" alt="">
@@ -20,19 +21,26 @@
                     </a>
                 </li>
 
-                <li>
+                <li class="menu-toggle">
+                    <button type="button" id="menuButton" aria-label="Menu" aria-expanded="false" aria-controls="navList">
+                        <img class="menu-zwart" src="../foto/menu.png" alt="">
+                        <img class="menu-wit" src="../foto/menu_wit.png" alt="">
+                    </button>
+                </li>
+
+                <li class="nav-link">
                     <a href="vaardigheden.html">Vaardigheden</a>
                 </li>
 
-                <li>
+                <li class="nav-link">
                     <a href="hobbys.html">Hobby's</a>
                 </li>
 
-                <li>
+                <li class="nav-link">
                     <a href="contact.html">Contact</a>
                 </li>
 
-                <li>
+                <li class="theme-item">
                     <button type="button" id="themeButton" aria-label="Schakel naar Dark Mode">
                         <img id="moonIcon" src="../foto/maan.png" alt="">
                         <img id="moonHover" src="../foto/maan_geel.png" alt="">

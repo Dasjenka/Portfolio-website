@@ -2,18 +2,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <title>DAS A PORTFOLIO</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DAS A PORTFOLIO</title>
     <script src="js/cookies.js" defer></script>
     <script src="js/theme.js" defer></script>
+    <script src="js/begroeting.js" defer></script>
+    <script src="js/menu.js" defer></script>
+    <script src="js/countdown.js" defer></script>
 </head>
 <body>
 
     <header>
         <nav>
-            <ul>
+            <ul id="navList">
+
+                <!-- LOGO -->
                 <li>
                     <a class="home" href="index.html" aria-label="Home">
                         <img class="logo-zwart" src="Logo/ZWART_Logo.png" alt="">
@@ -21,19 +27,29 @@
                     </a>
                 </li>
 
-                <li>
+                <!-- HAMBURGER MENU -->
+                <li class="menu-toggle">
+                    <button type="button" id="menuButton" aria-label="Menu" aria-expanded="false" aria-controls="navList">
+                        <img class="menu-zwart" src="foto/menu.png" alt="">
+                        <img class="menu-wit" src="foto/menu_wit.png" alt="">
+                    </button>
+                </li>
+
+                <!-- NAVIGATIELINKS -->
+                <li class="nav-link">
                     <a href="html/vaardigheden.html">Vaardigheden</a>
                 </li>
 
-                <li>
+                <li class="nav-link">
                     <a href="html/hobbys.html">Hobby's</a>
                 </li>
 
-                <li>
+                <li class="nav-link">
                     <a href="html/contact.html">Contact</a>
                 </li>
 
-                <li>
+                <!-- LIGHT & DARK MODE -->
+                <li class="theme-item">
                     <button type="button" id="themeButton" aria-label="Schakel naar Dark Mode">
                         <img id="moonIcon" src="foto/maan.png" alt="">
                         <img id="moonHover" src="foto/maan_geel.png" alt="">
@@ -41,6 +57,7 @@
                         <img id="sunHover" src="foto/zon_geel.png" alt="">
                     </button>
                 </li>
+
             </ul>
         </nav>
     </header>
@@ -48,7 +65,7 @@
     <main>
         <div class="wit">
 
-            <h1>WELKOM</h1>
+            <h1 id="welcomeMessage">WELKOM</h1>
 
             <div class="top-main">
 
@@ -104,6 +121,39 @@
             </a>
 
         </div>
+                <div class="countdown">
+
+                    <h2>PROJECT COUNTDOWN</h2>
+
+                    <div class="countdown-container">
+
+                        <div class="countdown-box">
+                            <span id="days">00</span>
+                            <p>Dagen</p>
+                        </div>
+
+                        <div class="countdown-box">
+                            <span id="hours">00</span>
+                            <p>Uren</p>
+                        </div>
+
+                        <div class="countdown-box">
+                            <span id="minutes">00</span>
+                            <p>Minuten</p>
+                        </div>
+
+                        <div class="countdown-box">
+                            <span id="seconds">00</span>
+                            <p>Seconden</p>
+                        </div>
+
+                    </div>
+
+                    <p id="countdownMessage">
+                        Resterende tijd tot de inleverdatum
+                    </p>
+
+                </div>
     </main>
 
     <footer>

@@ -1,0 +1,606 @@
+/* HAMBURGER MENU - DESKTOP */
+
+.menu-toggle {
+    display: none;
+}
+
+/* HAMBURGER BUTTON */
+
+#menuButton {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#menuButton img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+/* MENU GESLOTEN */
+
+#menuButton .menu-zwart {
+    display: block;
+}
+
+#menuButton .menu-wit {
+    display: none;
+}
+
+/* MENU GEOPEND */
+
+.menu-open #menuButton .menu-zwart {
+    display: none;
+}
+
+.menu-open #menuButton .menu-wit {
+    display: block;
+}
+
+
+/* KLEINERE DESKTOPSCHERMEN */
+
+@media (max-width: 1505px) {
+
+    /* HOBBY'S */
+
+    .hobbys-page .hobby-container {
+        width: 100%;
+        max-width: 1100px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hobbys-page .hobby-blok {
+        width: 100%;
+        max-width: 753px;
+        box-sizing: border-box;
+    }
+
+    .hobbys-page .hobby-tekst,
+    .hobbys-page .hobby-video {
+        min-width: 0;
+    }
+
+    .hobbys-page .hobby-video video {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+
+/* TABLETS EN KLEINERE LAPTOPS */
+
+@media (max-width: 1200px) {
+
+    /* HOMEPAGE */
+
+    .top-main {
+        gap: 30px;
+        width: 100%;
+    }
+
+    .heading,
+    .intro-foto {
+        width: 45%;
+        box-sizing: border-box;
+    }
+
+    .heading {
+        height: auto;
+    }
+
+    .bottom-main {
+        gap: 25px;
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+    .bottom-main a {
+        height: auto;
+        min-height: 200px;
+    }
+
+    /* CONTACT */
+
+    .contact-page .contact-container {
+        gap: 25px;
+    }
+
+    .contact-page .contact-info,
+    .contact-page .contact-form {
+        flex: 1;
+        min-width: 0;
+        max-width: 500px;
+    }
+
+    .contact-page .contact-info,
+    .contact-page form {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .contact-page .contact-info p {
+        overflow-wrap: anywhere;
+    }
+
+    .contact-page form input,
+    .contact-page form textarea {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .contact-page form button {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .contact-page .contact-info iframe {
+        box-sizing: border-box;
+    }
+}
+
+
+/* MOBIELE SCHERMEN */
+
+@media (max-width: 768px) {
+
+    /* HEADER */
+
+    header {
+        padding: 15px 15px 0;
+    }
+
+    /* NAVBAR */
+
+    nav ul {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    /* HAMBURGER MENU TONEN */
+
+    .menu-toggle {
+        display: block;
+        order: 1;
+    }
+
+    /* DARK MODE KNOP RECHTS */
+
+    .theme-item {
+        order: 2;
+        margin-left: auto;
+        margin-right: 25px;
+    }
+
+    /* NAVIGATIELINKS VERBERGEN */
+
+    .nav-link {
+        display: none;
+        order: 3;
+        width: 100%;
+    }
+
+    /* NAVIGATIELINKS OPENKLAPPEN */
+
+    nav ul.menu-open .nav-link {
+        display: block;
+    }
+
+    nav ul.menu-open {
+        border-radius: 25px;
+        padding-bottom: 10px;
+    }
+
+    .nav-link a {
+        text-align: center;
+    }
+
+    /* ACHTERGROND */
+
+    body {
+        background-size: auto;
+    }
+
+    /* TITELS */
+
+    h1 {
+        font-size: 30px;
+    }
+
+
+    /* ======================== */
+    /* HOMEPAGE                 */
+    /* ======================== */
+
+    .wit {
+        padding: 0 15px 25px;
+        min-height: auto;
+    }
+
+    .top-main {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        width: 100%;
+        padding-bottom: 30px;
+    }
+
+    .heading {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        padding: 20px;
+    }
+
+    .heading h2 {
+        font-size: 30px;
+    }
+
+    .heading p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .intro-foto {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+    }
+
+    .bottom-main {
+        flex-direction: column;
+        gap: 25px;
+        padding: 40px 15px;
+    }
+
+    .bottom-main a {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        min-height: 200px;
+        box-sizing: border-box;
+    }
+
+
+    /* ======================== */
+    /* VAARDIGHEDEN             */
+    /* ======================== */
+
+    .vaardigheden-page main {
+        padding: 0 15px 25px;
+    }
+
+    /* MIJN ONTWIKKELING */
+
+    .vaardigheden-page .ontwikkeling {
+        width: 100%;
+        max-width: 542px;
+        box-sizing: border-box;
+        margin: 40px auto 20px;
+        padding: 20px;
+    }
+
+    /* TABEL */
+
+    .vaardigheden-page table {
+        width: 100%;
+        max-width: 650px;
+        box-sizing: border-box;
+        table-layout: fixed;
+        padding: 10px;
+        border-spacing: 0 6px;
+    }
+
+    .vaardigheden-page th,
+    .vaardigheden-page td {
+        font-size: 14px;
+        padding: 10px 8px;
+        overflow-wrap: anywhere;
+    }
+
+    /* GIFS */
+
+    .vaardigheden-page .gif {
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+        margin-top: 20px;
+    }
+
+    .vaardigheden-page #gif1 {
+        margin-left: 0;
+        transform: none;
+    }
+
+    .vaardigheden-page #gif3 {
+        margin-right: 0;
+        transform: none;
+    }
+
+
+    /* ======================== */
+    /* HOBBY'S                  */
+    /* ======================== */
+
+    .hobbys-page main {
+        padding: 0 15px 25px;
+    }
+
+    /* HOBBY CONTAINER */
+
+    .hobbys-page .hobby-container {
+        width: 100%;
+        margin: 40px auto 0;
+        gap: 30px;
+        align-items: center;
+    }
+
+    /* HOBBY BLOKKEN */
+
+    .hobbys-page .hobby-blok {
+        flex-direction: column;
+        align-self: center;
+        width: 100%;
+        max-width: 450px;
+        padding: 20px;
+        gap: 20px;
+        box-sizing: border-box;
+    }
+
+    /* HOBBY TEKST */
+
+    .hobbys-page .hobby-tekst {
+        width: 100%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .hobbys-page .hobby-tekst h2 {
+        font-size: 22px;
+    }
+
+    .hobbys-page .hobby-tekst p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    /* VIDEO */
+
+    .hobbys-page .hobby-video {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .hobbys-page .hobby-video video {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        box-sizing: border-box;
+    }
+
+    /* PIXEL ART */
+
+    .hobbys-page #pixel-art {
+        align-self: center;
+        flex-direction: column-reverse;
+    }
+
+
+    /* ======================== */
+    /* CONTACT                  */
+    /* ======================== */
+
+    .contact-page main {
+        padding: 0 15px 25px;
+    }
+
+    /* CONTACT CONTAINER */
+
+    .contact-page .contact-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        transform: none;
+        margin-top: 40px;
+    }
+
+    /* CONTACTINFORMATIE */
+
+    .contact-page .contact-info {
+        width: 100%;
+        max-width: 500px;
+        padding: 20px;
+        margin-top: 0;
+        box-sizing: border-box;
+    }
+
+    .contact-page .contact-info h2 {
+        font-size: 24px;
+        transform: none;
+    }
+
+    .contact-page .contact-info p {
+        font-size: 16px;
+        transform: none;
+        overflow-wrap: anywhere;
+    }
+
+    /* GOOGLE MAPS */
+
+    .contact-page .contact-info iframe {
+        width: 100%;
+        height: 250px;
+        margin-top: 15px;
+        box-sizing: border-box;
+    }
+
+    /* CONTACTFORMULIER */
+
+    .contact-page .contact-form {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .contact-page form {
+        width: 100%;
+        padding: 20px;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .contact-page .contact-form h2 {
+        font-size: 24px;
+        transform: none;
+    }
+
+    .contact-page .contact-form p {
+        font-size: 16px;
+        line-height: 1.5;
+        transform: none;
+    }
+
+    .contact-page form label {
+        font-size: 18px;
+        margin-bottom: 5px;
+    }
+
+    .contact-page form input,
+    .contact-page form textarea {
+        width: 100%;
+        font-size: 16px;
+        box-sizing: border-box;
+    }
+
+    .contact-page form button {
+        width: 100%;
+        max-width: 240px;
+    }
+
+
+    /* ======================== */
+    /* FOOTER                   */
+    /* ======================== */
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+        padding: 20px;
+    }
+}
+
+
+/* EXTRA KLEINE SCHERMEN */
+
+@media (max-width: 480px) {
+
+    /* TITELS */
+
+    h1 {
+        font-size: 25px;
+    }
+
+    /* HOMEPAGE */
+
+    .heading h2 {
+        font-size: 25px;
+    }
+
+    .heading {
+        padding: 15px;
+    }
+
+    /* VAARDIGHEDEN */
+
+    .vaardigheden-page .ontwikkeling {
+        padding: 15px;
+    }
+
+    .vaardigheden-page table {
+        padding: 8px;
+    }
+
+    .vaardigheden-page th,
+    .vaardigheden-page td {
+        font-size: 12px;
+        padding: 10px 6px;
+    }
+
+    /* HOBBY'S */
+
+    .hobbys-page .hobby-blok {
+        padding: 15px;
+    }
+
+    .hobbys-page .hobby-tekst h2 {
+        font-size: 20px;
+    }
+
+    /* CONTACT */
+
+    .contact-page .contact-info,
+    .contact-page form {
+        padding: 15px;
+    }
+
+    .contact-page .contact-info h2,
+    .contact-page .contact-form h2 {
+        font-size: 22px;
+    }
+
+    .contact-page .contact-info iframe {
+        height: 220px;
+    }
+}
+
+/* RESPONSIVE COUNTDOWN */
+
+@media (max-width: 768px) {
+
+    .countdown {
+        width: calc(100% - 30px);
+        max-width: 450px;
+        padding: 20px;
+        margin: 30px auto;
+    }
+
+    .countdown h2 {
+        font-size: 25px;
+    }
+
+    .countdown-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .countdown-box span {
+        font-size: 35px;
+    }
+
+    .countdown-box p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .countdown {
+        padding: 15px;
+    }
+
+    .countdown h2 {
+        font-size: 20px;
+    }
+
+    .countdown-box span {
+        font-size: 30px;
+    }
+}
