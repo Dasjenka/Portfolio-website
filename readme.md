@@ -9,17 +9,16 @@ Voor de rest zag het er prima uit.
 # Feedback van meneer Bosterlaar: 
 JS iets simpeler maken, mijn js ziet er een beetje ingewikkeld uit. Het is wel werkend, maar te geavanceerd voor mijn niveau.
 
-# Reflectie Verbetering
-Als afronding heb ik de feedback van mijn klasgenoot Sem toegepast door mijn footer te veranderen en klikbaar te maken zodat bezoekers sneller bij de contact pagina kunnen komen. Ik heb het stukje "over ons" dat in de footer stond verwijderd, omdat ik al een stukje tekst op de hoofdpagina heb staan dat over mij gaat. 
 
-Ik heb toch nog geprobeerd om alle CSS aan te spreken in 1 CSS file voor de footer omdat ik geen zin had om alles toch maar weer opnieuw te veranderen en bij te werken. Ik heb de bestaande kleur van mijn footer tekst gebruikt door color: inherit te gebruiken en ook text-decoration: none om dat streepje te verwijderen dat onder Contact stond. Ik merk zelf wel dat het stiekem toch wel makkelijker en fijner is om alles dan in 1 CSS file te verwerken, ik probeer uit mijn comfortzone te stappen.
+## Reflectie
+Als afronding heb ik de feedback van mijn klasgenoot Sem toegepast door mijn footer aan te passen en het onderdeel ‘Contact’ klikbaar te maken. Hierdoor kunnen bezoekers gemakkelijker en sneller naar de contactpagina navigeren. Daarnaast heb ik het onderdeel ‘Over ons’ uit mijn footer verwijderd, omdat er op mijn hoofdpagina al een stukje tekst staat waarin ik over mezelf vertel. Ik vond het daarom niet nodig om dit onderdeel nogmaals terug te laten komen.
 
+Ik heb toch geprobeerd om de gezamenlijke CSS voor mijn footer in één CSS-bestand te verwerken. Dit zorgt ervoor dat ik niet telkens dezelfde aanpassingen in verschillende CSS-bestanden hoef te maken. Om de oorspronkelijke tekstkleur van mijn footer te behouden, heb ik `color: inherit` gebruikt. Daarnaast heb ik `text-decoration: none` gebruikt om het onderstreepje onder Contact te verwijderen. Ik merk dat het stiekem toch makkelijker en fijner is om gezamenlijke onderdelen in één CSS-bestand te verwerken. Hoewel ik het persoonlijk overzichtelijker vind om met aparte bestanden te werken, probeer ik steeds meer uit mijn comfortzone te stappen en andere werkwijzen uit te proberen.
 
-Door enorme demotivatie op school heb ik meer gebruik gemaakt van AI waardoor mijn code er wat anders uitziet vergeleken de rest en wat
-de meeste van mij verwachten op school. 
+Door mijn enorme demotivatie op school heb ik deze periode meer gebruikgemaakt van AI. Hierdoor ziet mijn code er op sommige plekken ingewikkelder uit dan wat er op mijn huidige niveau van mij wordt verwacht. Ik ben mij hiervan bewust en zie dit als een verbeterpunt voor mezelf.
 
-Gelukkig werkt mijn website met alle nieuwe toegevoegde onderdelen zoals de hamburger menu, DARK en LIGHT-knop, de countdown, cookie-melding, hoveren over onderdelen op de websites zoals afbeeldingen, dat de console log werkt etc.
+Gelukkig werkt mijn website met alle nieuw toegevoegde onderdelen, zoals het hamburgermenu, de dark- en lightmodeknop, de countdown, de cookiemelding en de hover-effecten op verschillende onderdelen van mijn website. Ook werkt de console.log zoals bedoeld. Ik ben tevreden dat ik deze onderdelen uiteindelijk werkend heb gekregen.
 
-Wat ik voor mijzelf de volgende keer beter kan doen is meer zelfstudie ongeacht de situatie waar ik in zit, minder gamen en meer vragen stellen. Ik vind dat ik in het begin van periode 2 juist minder heb gedaan vergeleken periode 1. 
+Wat ik de volgende periode beter kan doen, is meer tijd besteden aan zelfstudie, ongeacht de situatie waarin ik mij bevind. Daarnaast wil ik minder gamen, vaker vragen stellen en meer zelfstandig oefenen met programmeren. Ik merk dat ik in het begin van periode 2 minder inzet heb getoond in vergelijking met periode 1.
 
-Wat ik nu wel ga doen is de code die in mijn VS Code staat, op mijn manier leren begrijpen zodat ik alsnog aan een docent kan laten zien dat ik wel verstand heb over wat er nou precies gebeurd in mijn code, waarom het wel of niet werkt etc.
+Wat ik nu vooral wil doen, is de code die ik in Visual Studio Code heb staan op mijn eigen manier leren begrijpen. Ik wil uiteindelijk aan een docent kunnen uitleggen wat er precies in mijn code gebeurt, waarom bepaalde onderdelen wel of niet werken en waarom ik bepaalde keuzes heb gemaakt. Ik vind het namelijk belangrijk dat mijn website niet alleen werkt, maar dat ik ook begrijp hoe deze werkt.
