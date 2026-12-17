@@ -2,7 +2,7 @@ console.log("Countdown script loaded");
 
 // Inleverdatum van het project
 
-const deadline = new Date("2027-03-23T23:59:00+01:00").getTime();
+const deadline = new Date("2027-01-07T23:59:00+01:00").getTime();
 
 function updateCountdown() {
 
